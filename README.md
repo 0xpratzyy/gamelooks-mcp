@@ -4,7 +4,7 @@ Real game references and tested Three.js effects for AI coding agents.
 
 Your agent can look up how 5,867 published games handle interface, characters, maps, light and color, then build with 64 tested effects. Describe a problem in plain words, such as "the feet slide on the ground", and it names the technique and gives the fix.
 
-This repository holds the setup notes only. The server is hosted, and its source is not public.
+This repository holds the setup notes and the skill file. The server is hosted, and its source is not public.
 
 - Endpoint: `https://gamelooks.dev/mcp` (streamable HTTP)
 - Sign-in: OAuth, no API key to copy
@@ -32,6 +32,12 @@ Cursor, in `.cursor/mcp.json`:
 
 ```json
 { "mcpServers": { "gamelooks": { "url": "https://gamelooks.dev/mcp" } } }
+```
+
+The skill, which tells an agent which tool to use when:
+
+```
+npx skills add 0xpratzyy/gamelooks-mcp
 ```
 
 ## Tools

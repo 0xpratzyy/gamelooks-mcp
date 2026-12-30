@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "gamelooks": { "type": "http", "url": "https://gamelooks.dev/mcp" }
+  }
+}

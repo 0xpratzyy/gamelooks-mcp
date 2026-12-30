@@ -1,0 +1,9 @@
+{
+  "name": "gamelooks",
+  "version": "1.0.1",
+  "description": "Real game references for agents that build games: 5,867 published games taken apart, and 64 tested Three.js effects. A free account can search, Pro opens the rest.",
+  "author": { "name": "Gamelooks", "url": "https://gamelooks.dev" },
+  "homepage": "https://gamelooks.dev",
+  "repository": "https://github.com/0xpratzyy/gamelooks-mcp",
+  "keywords": ["gamedev", "threejs", "game-ui", "game-art", "mcp"]
+}
