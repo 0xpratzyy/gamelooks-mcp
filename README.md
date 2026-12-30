@@ -61,3 +61,7 @@ npx skills add 0xpratzyy/gamelooks-mcp
 | `get_kit` | A complete original art set for one kind of game |
 
 Game pictures belong to their owners and are shown from their own stores.
+
+## License
+
+The files in this repository are under the [MIT license](LICENSE). It does not cover the hosted server, the Gamelooks library or the game pictures.
