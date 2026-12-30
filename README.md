@@ -2,7 +2,7 @@
 
 Real game references and tested Three.js effects for AI coding agents.
 
-Your agent can look up how 5,867 published games handle interface, characters, maps, light and color, then build with 64 tested effects. Describe a problem in plain words, such as "the feet slide on the ground", and it names the technique and gives the fix.
+Your agent can look up how 6,012 published games handle interface, characters, maps, light and color, then build with 64 tested effects. Describe a problem in plain words, such as "the feet slide on the ground", and it names the technique and gives the fix.
 
 This repository holds the setup notes and the skill file. The server is hosted, and its source is not public.
 
