@@ -7,8 +7,8 @@ Your agent can look up how 5,867 published games handle interface, characters, m
 This repository holds the setup notes only. The server is hosted, and its source is not public.
 
 - Endpoint: `https://gamelooks.dev/mcp` (streamable HTTP)
-- Sign-in: OAuth with a free Gamelooks account
-- Status: beta, 500 calls a day
+- Sign-in: OAuth, no API key to copy
+- Price: a free account can search. Pro opens the rest, see https://gamelooks.dev/pricing
 - Setup for every app: https://gamelooks.dev/connect
 
 ## Add it
