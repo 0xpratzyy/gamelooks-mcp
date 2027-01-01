@@ -1,6 +1,6 @@
 {
   "name": "gamelooks",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Real game references for agents that build games: 6,012 published games taken apart, and 64 tested Three.js effects. A free account can search, Pro opens the rest.",
   "author": { "name": "Gamelooks", "url": "https://gamelooks.dev" },
   "homepage": "https://gamelooks.dev",

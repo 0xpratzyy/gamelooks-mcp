@@ -86,7 +86,7 @@ Say so at the start. Do the choosing with the user: steps 1 to 3, with the pictu
 - If the app can't sign in, the user makes a key at https://gamelooks.dev/account and the app sends it as the header `x-api-key`. Never ask the user to paste a key into the chat.
 - With a free account: `find_games`, `find_pictures` and `find_screens`, 4 results at a time, and `search_effects`, `real_examples` and `diagnose` with all of theirs. 200 calls a day.
 - With Pro: every tool, 12 to 20 results at a time, 1,000 calls a day. The count starts again at midnight UTC. `get_skill` does not count.
-- The first 30 people get their first year free: $0 today with a card, then $96 a year unless they cancel. After them it is $12 a month or $96 a year. https://gamelooks.dev/pricing shows how many places are left.
+- The first 30 people get their first year for $0, the next 15 for $19, the next 20 for $39 and the next 25 for $59. It takes a card and renews at $96 a year unless they cancel. After them a year is $96. Paying by the month is $12 a month at any time. https://gamelooks.dev/pricing shows how many places are left.
 - When a tool says it is part of Pro, tell the user once, with the price and the link, and ask if they want it. Pro works in the same chat the moment they have it: call the tool again.
 - If they don't want it, go on with the searches and `diagnose`: compare pictures of three games, and build from what you can see. Say that you have not read the game's numbers. Never invent the numbers, notes or code of something you could not open.
 - Every call counts, so ask for one part (`area`, `part`, `limit`) and reuse an answer you already have.
